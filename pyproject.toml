@@ -1,0 +1,24 @@
+[project]
+name = "langchain-pc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "huggingface-hub>=1.4.1",
+    "instructorembedding>=1.0.1",
+    "ipykernel>=7.1.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-google-genai>=4.2.0",
+    "langchain-groq>=1.1.1",
+    "langchain-openai>=1.1.7",
+    "langgraph>=1.0.7",
+    "openai>=2.16.0",
+    "pypdf>=6.7.0",
+    "pypdf2>=3.0.1",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers>=5.2.3",
+    "streamlit>=1.54.0",
+]
